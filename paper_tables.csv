@@ -1,0 +1,118 @@
+table,row,column,cell_text
+Table1,Age (year),Infection group (n = 10),63.98 ± 12.26
+Table1,Age (year),Non-infection group (n = 180),63.10 ± 12.75
+Table1,Age (year),t/χ2 value,0.213
+Table1,Age (year),P value,0.832
+Table1,Gender (case),Infection group (n = 10),
+Table1,Gender (case),Non-infection group (n = 180),
+Table1,Gender (case),t/χ2 value,
+Table1,Gender (case),P value,
+Table1,Male,Infection group (n = 10),8
+Table1,Male,Non-infection group (n = 180),98
+Table1,Male,t/χ2 value,2.508
+Table1,Male,P value,0.113
+Table1,Female,Infection group (n = 10),2
+Table1,Female,Non-infection group (n = 180),82
+Table1,Female,t/χ2 value,
+Table1,Female,P value,
+Table1,Body mass index (kg/m2),Infection group (n = 10),24.38 ± 2.76
+Table1,Body mass index (kg/m2),Non-infection group (n = 180),24.89 ± 2.86
+Table1,Body mass index (kg/m2),t/χ2 value,0.550
+Table1,Body mass index (kg/m2),P value,0.583
+Table1,Side (case),Infection group (n = 10),
+Table1,Side (case),Non-infection group (n = 180),
+Table1,Side (case),t/χ2 value,
+Table1,Side (case),P value,
+Table1,Left,Infection group (n = 10),7
+Table1,Left,Non-infection group (n = 180),86
+Table1,Left,t/χ2 value,1.872
+Table1,Left,P value,0.171
+Table1,Right,Infection group (n = 10),3
+Table1,Right,Non-infection group (n = 180),94
+Table1,Right,t/χ2 value,
+Table1,Right,P value,
+Table2,CRP (mg/L),Infection group (n = 10),42.65 ± 10.54
+Table2,CRP (mg/L),Non-infection group (n = 180),8.95 ± 2.65
+Table2,CRP (mg/L),t value,29.938
+Table2,CRP (mg/L),P value,<0.001
+Table2,ESR (mm/h),Infection group (n = 10),54.98 ± 15.09
+Table2,ESR (mm/h),Non-infection group (n = 180),22.45 ± 5.61
+Table2,ESR (mm/h),t value,15.662
+Table2,ESR (mm/h),P value,<0.001
+Table2,FIB (g/L),Infection group (n = 10),5.87 ± 1.57
+Table2,FIB (g/L),Non-infection group (n = 180),3.42 ± 0.87
+Table2,FIB (g/L),t value,8.234
+Table2,FIB (g/L),P value,<0.001
+Table2,ALB (g/L),Infection group (n = 10),37.08 ± 7.43
+Table2,ALB (g/L),Non-infection group (n = 180),40.79 ± 4.16
+Table2,ALB (g/L),t value,2.612
+Table2,ALB (g/L),P value,0.009
+Table2,GLO (g/L),Infection group (n = 10),32.76 ± 6.32
+Table2,GLO (g/L),Non-infection group (n = 180),26.05 ± 4.52
+Table2,GLO (g/L),t value,5.652
+Table2,GLO (g/L),P value,<0.001
+Table2,AFR,Infection group (n = 10),7.94 ± 3.13
+Table2,AFR,Non-infection group (n = 180),12.96 ± 3.36
+Table2,AFR,t value,4.613
+Table2,AFR,P value,<0.001
+Table2,CAGR,Infection group (n = 10),39.84 ± 14.92
+Table2,CAGR,Non-infection group (n = 180),6.68 ± 1.63
+Table2,CAGR,t value,28.107
+Table2,CAGR,P value,<0.001
+Table3,CRP,Beta value,1.201
+Table3,CRP,SE value,0.376
+Table3,CRP,Ward value,10.205
+Table3,CRP,OR value,3.324
+Table3,CRP,95% CI,[1.590–6.945]
+Table3,CRP,P value,0.000
+Table3,ESR,Beta value,0.732
+Table3,ESR,SE value,0.269
+Table3,ESR,Ward value,8.132
+Table3,ESR,OR value,2.118
+Table3,ESR,95% CI,[1.265–3.582]
+Table3,ESR,P value,0.004
+Table3,FIB,Beta value,1.264
+Table3,FIB,SE value,0.623
+Table3,FIB,Ward value,4.275
+Table3,FIB,OR value,3.142
+Table3,FIB,95% CI,[1.076–11.653]
+Table3,FIB,P value,0.035
+Table3,ALB,Beta value,−0.800
+Table3,ALB,SE value,0.121
+Table3,ALB,Ward value,43.792
+Table3,ALB,OR value,0.449
+Table3,ALB,95% CI,[0.354–0.569]
+Table3,ALB,P value,0.000
+Table3,GLO,Beta value,0.683
+Table3,GLO,SE value,0.332
+Table3,GLO,Ward value,4.182
+Table3,GLO,OR value,1.985
+Table3,GLO,95% CI,[1.036–3.821]
+Table3,GLO,P value,0.010
+Table3,AFR,Beta value,−0.532
+Table3,AFR,SE value,0.143
+Table3,AFR,Ward value,13.878
+Table3,AFR,OR value,0.587
+Table3,AFR,95% CI,[0.443–0.776]
+Table3,AFR,P value,0.000
+Table3,CAGR,Beta value,0.903
+Table3,CAGR,SE value,0.336
+Table3,CAGR,Ward value,7.235
+Table3,CAGR,OR value,2.469
+Table3,CAGR,95% CI,[1.277–4.770]
+Table3,CAGR,P value,0.000
+Table4,AFR,AUC,0.739
+Table4,AFR,95% CI,[0.596–0.881]
+Table4,AFR,Best cut-off value,9.03
+Table4,AFR,Sensitivity (%),88.93
+Table4,AFR,Specificity (%),62.54
+Table4,CAGR,AUC,0.780
+Table4,CAGR,95% CI,[0.653–0.909]
+Table4,CAGR,Best cut-off value,15.35
+Table4,CAGR,Sensitivity (%),91.43
+Table4,CAGR,Specificity (%),64.65
+Table4,Joint detection,AUC,0.858
+Table4,Joint detection,95% CI,[0.756–0.960]
+Table4,Joint detection,Best cut-off value,\
+Table4,Joint detection,Sensitivity (%),92.68
+Table4,Joint detection,Specificity (%),81.25
