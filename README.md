@@ -41,13 +41,44 @@ These lines reproduce the nine numeric columns of both sheets in MATLAB:
 ```matlab
 rng(0)
 randn(821,1);                                % 821 draws, not matched
+
+% Table 1: Age and Body Mass Index
 Age_inf = 63.98 + 12.26*randn(10,1);         % Infection group
 BMI_inf = 24.38 +  2.76*randn(10,1);
 BMI_non = 24.89 +  2.86*randn(180,1);        % Non-infection group
 Age_non = 63.10 + 12.75*randn(180,1);
-CRP_inf = 42.65 + 10.54*randn(10,1);   ESR_inf = 54.98 + 15.09*randn(10,1);   % ... FIB, ALB, GLO, AFR, CAGR
-CRP_non =  8.95 +  2.65*randn(180,1);  ESR_non = 22.45 +  5.61*randn(180,1);  % ... FIB, ALB, GLO, AFR, CAGR
-% each column is then rounded to the digits the sheet prints (Age 0, BMI 2, the others 1)
+
+% Table 2, Infection group (10 patients)
+CRP_inf  = 42.65 + 10.54*randn(10,1);
+ESR_inf  = 54.98 + 15.09*randn(10,1);
+FIB_inf  =  5.87 +  1.57*randn(10,1);
+ALB_inf  = 37.08 +  7.43*randn(10,1);
+GLO_inf  = 32.76 +  6.32*randn(10,1);
+AFR_inf  =  7.94 +  3.13*randn(10,1);
+CAGR_inf = 39.84 + 14.92*randn(10,1);
+
+% Table 2, Non-infection group (180 patients)
+CRP_non  =  8.95 +  2.65*randn(180,1);
+ESR_non  = 22.45 +  5.61*randn(180,1);
+FIB_non  =  3.42 +  0.87*randn(180,1);
+ALB_non  = 40.79 +  4.16*randn(180,1);
+GLO_non  = 26.05 +  4.52*randn(180,1);
+AFR_non  = 12.96 +  3.36*randn(180,1);
+CAGR_non =  6.68 +  1.63*randn(180,1);
+
+% round each column to the digits the sheet prints (Age 0, BMI 2, the others 1)
+Age_inf = round(Age_inf);            Age_non = round(Age_non);
+BMI_inf = round(BMI_inf*100)/100;    BMI_non = round(BMI_non*100)/100;
+CRP_inf  = round(CRP_inf*10)/10;     CRP_non  = round(CRP_non*10)/10;
+ESR_inf  = round(ESR_inf*10)/10;     ESR_non  = round(ESR_non*10)/10;
+FIB_inf  = round(FIB_inf*10)/10;     FIB_non  = round(FIB_non*10)/10;
+ALB_inf  = round(ALB_inf*10)/10;     ALB_non  = round(ALB_non*10)/10;
+GLO_inf  = round(GLO_inf*10)/10;     GLO_non  = round(GLO_non*10)/10;
+AFR_inf  = round(AFR_inf*10)/10;     AFR_non  = round(AFR_non*10)/10;
+CAGR_inf = round(CAGR_inf*10)/10;    CAGR_non = round(CAGR_non*10)/10;
+
+% the generated columns of the Infection group
+disp([Age_inf BMI_inf CRP_inf ESR_inf FIB_inf ALB_inf GLO_inf AFR_inf CAGR_inf])
 ```
 
 - **Parameters.** Every mean and SD is the one printed in Table 1 or Table 2 for that column and group. With them, each of the 1,710 generated values rounds to the printed value (`replay.py` prints the largest miss per column, at most 1.000 of the rounding half-step). The match is sensitive to those two-decimal values: shifting every mean by 0.01 leaves only 1,387 or 1,380 of the 1,710 cells matching (check 9).
